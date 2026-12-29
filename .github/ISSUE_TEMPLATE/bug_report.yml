@@ -1,0 +1,82 @@
+name: 不具合の報告 / Bug report
+description: Marjyo が正しく動作しないときにお知らせください。 / Report something that is not working.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issue は誰でも閲覧できます。API キー、確認コード、メールアドレス、お客様の機密情報は書き込まないでください。
+        脆弱性は [セキュリティポリシー](https://github.com/marjyo/marjyo/security/policy) の手順で報告してください。
+
+        Issues are public. Do not include API keys, confirmation codes, email addresses or confidential information.
+  - type: input
+    id: version
+    attributes:
+      label: Marjyo のバージョン / Version
+      description: macOS は「Marjyo」メニューの「Marjyo のバージョン情報」、Windows は「ヘルプ」の「バージョン情報」で確認できます。
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: OS
+      options:
+        - macOS（Apple Silicon）
+        - macOS（Intel）
+        - Windows（64bit）
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: OS のバージョン / OS version
+    validations:
+      required: true
+  - type: dropdown
+    id: display-language
+    attributes:
+      label: 表示言語 / Display language
+      options:
+        - 日本語
+        - English
+  - type: textarea
+    id: steps
+    attributes:
+      label: 再現手順 / Steps to reproduce
+      description: 不具合が起きるまでの操作を、順番に書いてください。
+      placeholder: |
+        1. 
+        2. 
+        3. 
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待した動作 / Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 実際の動作 / Actual behavior
+      description: エラーメッセージが表示された場合は、その内容も書いてください。
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: スクリーンショット / Screenshots
+      description: 画像をこの欄にドラッグ＆ドロップすると添付できます。機密情報が写っていないことを確認してください。
+  - type: textarea
+    id: additional
+    attributes:
+      label: 補足 / Additional information
+      description: 発生する頻度や、試したことがあれば書いてください。
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 確認 / Confirmation
+      options:
+        - label: 機密情報や個人情報が含まれていないことを確認しました。 / This report contains no confidential or personal information.
+          required: true

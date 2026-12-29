@@ -1,0 +1,47 @@
+name: 機能の要望 / Feature request
+description: 追加してほしい機能や、改善してほしい点をお知らせください。 / Suggest a new feature or an improvement.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issue は誰でも閲覧できます。お客様の機密情報や個人情報は書き込まないでください。
+
+        Issues are public. Do not include confidential or personal information.
+  - type: textarea
+    id: problem
+    attributes:
+      label: 困っていること / Problem
+      description: どのような作業で、何に困っているかを書いてください。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 希望する機能や動作 / Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 現在の対処方法 / Current workaround
+      description: ほかのツールや手作業で対処している場合は、その方法を書いてください。
+  - type: dropdown
+    id: area
+    attributes:
+      label: 関係する機能 / Area
+      multiple: true
+      options:
+        - 編集 / Editing
+        - AI
+        - レビュー / Review
+        - 版数 / Versions
+        - 出力 / Output
+        - 用語集 / Glossary
+        - アカウントとライセンス / Account and license
+        - その他 / Other
+  - type: textarea
+    id: additional
+    attributes:
+      label: 補足 / Additional information
+      description: 参考になる画像や資料があれば添付してください。

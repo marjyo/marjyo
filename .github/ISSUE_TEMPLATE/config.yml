@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 脆弱性の報告 / Report a vulnerability
+    url: https://github.com/marjyo/marjyo/security/policy
+    about: 脆弱性は Issue に書き込まず、セキュリティポリシーの手順で報告してください。 / Please report vulnerabilities privately.
+  - name: 購入・ライセンス・そのほかのご質問 / Other questions
+    url: https://github.com/marjyo/marjyo#お問い合わせ
+    about: お問い合わせ窓口をご案内しています。 / See the contact section of the README.
